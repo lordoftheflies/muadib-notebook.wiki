@@ -5,3 +5,5 @@ Welcome to the muadib-notebook wiki!
 * [Django](https://www.djangoproject.com/)
 * [Django Configurations](https://django-configurations.readthedocs.io/en/stable/)
 * [Django Extensions](https://django-extensions.readthedocs.io/en/latest/)
+* [Django REST framework](http://www.django-rest-framework.org/)
+* [Django Allauth](http://django-allauth.readthedocs.io/en/latest/)
